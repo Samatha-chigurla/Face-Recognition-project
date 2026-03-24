@@ -1,0 +1,16 @@
+#Ignore dataset folder
+dataset/
+datasets/
+
+#Ignore images
+*.jpg
+*.jpeg
+*.png
+
+#Ignore Python cache
+__pycache__/
+*.__pycache__
+
+#Ignore system files
+.DS_store
+Thumbs.db
